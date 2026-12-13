@@ -15,6 +15,7 @@ layout: page
 ## Management hub installation overview
 Complete the management hub installation and configuration before starting the Open Horizon node tasks.
 
+* [System requirements](requirements.md)
 * [Configuration](configuration.md)
 
 ## Management hub installation flow

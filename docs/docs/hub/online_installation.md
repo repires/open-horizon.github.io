@@ -46,7 +46,7 @@ export VAULT_DISABLE_TLS=false
 
 IMPORTANT: At the end of a successful installation, credentials and secrets will be shown once on the screen.  Administrators, please capture this information and save it for future use.  There is no way to recover this.
 
-Use the `deploy-mgmt-hub.sh` script to deploy the Open Horizon management hub services, agent, and CLI on this host. To deploy the management hub services (`agbot`, `exchange`, `css`, `fdo`, `postgre`, `mongo`), the agent, and the CLI on the current host, run the following command:
+Use the `deploy-mgmt-hub.sh` script to deploy the Open Horizon management hub services, agent, and CLI on this host. The management hub is the set of services deployed together (`agbot`, `exchange`, `css`, `fdo`, `postgre`, `mongo`); the Exchange is one component of the management hub, not a synonym for it. To deploy the management hub services, the agent, and the CLI on the current host, run the following command:
 
 ```shell
 curl -sSL https://raw.githubusercontent.com/open-horizon/devops/master/mgmt-hub/deploy-mgmt-hub.sh | bash -s -- -A -R -E
