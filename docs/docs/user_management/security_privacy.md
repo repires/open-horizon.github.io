@@ -45,6 +45,17 @@ The Open Horizon management hub contains several instances of an Agbot, which ar
 
 A compromised Agbot can attempt to propose malicious workload deployments, but the proposed deployment must meet the security requirements that are stated in the agent section. Even though the Agbot initiates workload deployment it has no authority to create workloads and container configurations and therefore is unable to propose its own malicious workloads.
 
+### Node and Agbot token requirements {: #node-and-agbot-token-requirements }
+
+The Horizon exchange enforces minimum requirements for all node and Agbot tokens:
+
+- At least 15 characters
+- At least one digit
+- At least one uppercase letter
+- At least one lowercase letter
+
+For Korean, Japanese, and Chinese tokens, only the minimum length and digit requirements apply.
+
 ## Horizon exchange
 
 Horizon exchange is a centralized, replicated, and load balanced REST API server. It functions as a shared database of metadata for users, organizations, edge nodes, published services, policies, and patterns. It also enables the distributed agents and Agbots to deploy containerized workloads by providing the storage for the secure control plane, until the messages can be retrieved. The Horizon exchange is unable to read the control messages because it does not possess the private RSA key to decrypt the message. Thus a compromised Horizon exchange is incapable of spying on the control plane traffic. For more information on the role of the exchange, see [Overview of IBM&reg; Edge Application Manager](../getting_started/overview_oh.md).
