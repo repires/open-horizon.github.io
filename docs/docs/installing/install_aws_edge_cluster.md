@@ -1,12 +1,14 @@
 ---
+copyright: Contributors to the Open Horizon project
+years: 2026
 title: Installing an AWS EKS cluster
 description: Documentation for installing an Amazon EKS cluster as an edge cluster
+lastupdated: 2026-12-14
 nav_order: 8
 parent: Installing edge clusters
-years: 2022 - 2026
-lastupdated: 2026-12-13
 ---
-# Install an AWS EKS cluster
+
+# Installing an AWS EKS cluster
 
 This page describes how to install an Amazon EKS cluster for use as an edge cluster.
 
@@ -35,19 +37,14 @@ kubectl get nodes
 kubectl get storageclass
 ```
 
-If no default StorageClass exists, set `EDGE_CLUSTER_STORAGE_CLASS` to a valid class (e.g., `gp3`) or create a new one. See the [AWS EBS CSI driver documentation](https://docs.aws.amazon.com/eks/latest/userguide/ebs-csi.html) for details.
+If no default StorageClass exists, set `EDGE_CLUSTER_STORAGE_CLASS` to a valid class (for example, `gp3`) or create a new one. See the [AWS EBS CSI driver documentation](https://docs.aws.amazon.com/eks/latest/userguide/ebs-csi.html) for details.
 
 ## Choose a registry
 
 Choose how your edge cluster will access container images:
 
-- **Remote registry (ECR)**: Configure variables in `setting_remote_image_registry.md` with ECR credentials and repository URL.
-- **Local registry**: Set up a local registry as described in `setup_k3s_image_registry.md` or `setting_remote_image_registry.md`.
+- **Remote registry (ECR)**: [Setting variables to use a remote image registry](./setting_remote_image_registry.md) with ECR credentials and repository URL.
 
 ## Install the agent
 
-Install the Open Horizon agent on the EKS cluster. See the generic agent installation instructions in [Installing the agent on an edge cluster](https://docs.open-horizon.io/docs/installing_agent_on_edge_cluster.md).
-
----
-
--- hive: backend=omp model=9router/hive-free effort=default
+Install the Open Horizon agent on the EKS cluster. See the generic agent installation instructions in [Installing the agent on an edge cluster](../anax/docs/installing_agent_on_edge_cluster.md).

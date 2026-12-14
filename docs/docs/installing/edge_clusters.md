@@ -1,11 +1,14 @@
 ---
+copyright: Contributors to the Open Horizon project
+years: 2021 - 2026
 title: Installing edge clusters
 description: Documentation for Installing edge clusters
+lastupdated: 2026-08-20
 nav_order: 6
 has_children: True
 has_toc: False
-lastupdated: 2026-08-20
 ---
+
 # Installing edge clusters
 
 Open Horizon edge cluster capability helps you manage and deploy workloads from a management hub cluster to remote instances of OpenShift® Container Platform or other Kubernetes-based clusters. Edge clusters are Open Horizon edge nodes that are Kubernetes clusters. An edge cluster enables use cases at the edge, which require colocation of compute with business operations, or that require more scalability, availability, and compute capability than what can be supported by an edge device. Further, it is not uncommon for edge clusters to provide application services that are needed to support services running on edge devices due to their close proximity to edge devices. Open Horizon deploys edge services to an edge cluster, via a Kubernetes operator, enabling t…
