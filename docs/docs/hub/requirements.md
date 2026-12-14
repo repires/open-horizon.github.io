@@ -21,6 +21,7 @@ The management hub requires a machine or virtual machine with the following:
 - **Operating system**: One of the following:
   - Fedora 36 or later
   - Red Hat Enterprise Linux 8.x or later (ppc64le)
+  - Red Hat Enterprise Linux 8.x or later (riscv64)
   - Ubuntu 24.x or later (x86_64)
   - macOS (experimental)
 

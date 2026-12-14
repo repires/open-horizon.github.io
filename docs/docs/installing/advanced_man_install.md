@@ -32,7 +32,7 @@ This content describes each manual step to install the Open Horizon agent on an 
 
 **Note**: If your Linux&reg; is not one of the supported distributions and it supports containers, see [Container Agent Installation](../anax/docs/agent_container_manual_deploy.md) for instructions about how to use the containerized agent.
 
-### Installing the agent on Linux&reg; (ARM 32-bit, ARM 64-bit, ppc64le, or x86_64) edge devices or virtual machines
+### Installing the agent on Linux&reg; (ARM 32-bit, ARM 64-bit, ppc64le, RISC-V 64-bit, or x86_64) edge devices or virtual machines
 
 Follow these steps:
 

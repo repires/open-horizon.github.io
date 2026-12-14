@@ -88,6 +88,8 @@ linux_bit_notm:
   Linux x86_64
 linux_ppc64le_notm:
   Linux ppc64le
+riscv64:
+  RISC-V 64-bit
 mac_notm:
   Mac
 mac:
