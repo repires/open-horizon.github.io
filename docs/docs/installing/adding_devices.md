@@ -40,6 +40,7 @@ To install and configure your edge device, click the link that represents your e
 
 - [Linux x86_64 devices or virtual machines](#x86-machines)
 - [Red Hat Enterprise Linux&reg; 8.x / 9.x / 10.x devices or virtual machines](#rhel8)
+- [Red Hat Enterprise Linux&reg; / Fedora on aarch64 devices or virtual machines](#rhel8-aarch64)
 - [Linux ppc64le devices or virtual machines](#ppc64le-machines)
 - [Linux on ARM (32-bit)](#arm-32-bit); for example, Raspberry Pi running Raspberry Pi OS
 - [Linux on ARM (64-bit)](#arm-64-bit); for example, NVIDIA Jetson Nano, TX1, or TX2
@@ -233,7 +234,39 @@ Now that your edge device is prepared, continue on to [Installing the agent](reg
 
    3. Install the most recent version of Docker on your device. For more information, see [Install Docker&reg; ](https://docs.docker.com/engine/install/debian/).
 
-Now that your edge device is prepared, continue on to [Installing the agent](registration.md).
+## Red Hat Enterprise Linux&reg; / Fedora on aarch64 devices or virtual machines {: #rhel8-aarch64 }
+
+### Hardware requirements
+
+- 64-bit ARM device running Red Hat Enterprise Linux&reg; 8.x / 9.x / 10.x or Fedora (aarch64)
+- An internet connection for your device (wired or WiFi)
+- (optional) Sensor hardware: Many Horizon edge services require specialized sensor hardware
+
+### Procedure
+
+Prepare your device by installing Red Hat Enterprise Linux&reg; or Fedora for aarch64.
+
+Install the most recent version of Podman on your device.
+
+Install the device agent RPM package:
+
+```bash
+sudo dnf install ./*horizon*.rpm
+```
+
+or if your system uses YUM:
+
+```bash
+sudo yum install ./*horizon*.rpm
+```
+
+Verify the installation:
+
+```bash
+hzn version
+```
+
+The output should show `architecture: aarch64`.
 
 ## macOS {: #mac-os-x }
 
