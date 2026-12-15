@@ -32,6 +32,17 @@ By default, agents and Agbots communicate with the exchange via TLS 1.3. But TLS
 ### Agents {: #agents }
 
 Open Horizon agents outnumber all of the other actors in Open Horizon. An agent runs on each of the managed edge nodes. Each agent has authority to manage only that edge node. A compromised agent does not have any authority to affect any other edge nodes, or any other component of the system. Each node has unique credentials that are stored in its own root protected storage. The Horizon exchange ensures that a node can only access its own resources. When a node is registered, by using the `hzn register` command, it is possible to provide an authentication token. However, it is best practice to allow the agent to generate its own token so that no person is aware of the node credentials, which reduces the potential for compromising the edge node.
+### Node/Agbot Token Requirements
+
+All Node and Agbot tokens must meet the following minimum requirements:
+* A digit must occur at least once.
+* A minimum of 15 characters.
+* At least one uppercase letter.
+* At least one lowercase letter.
+
+For Korean, Japanese, and Chinese locales, the requirements are:
+* A digit must occur at least once.
+* A minimum of 15 characters.
 
 The agent is secure from network attacks because it has no listening ports on the host network. All communication between the agent and the management hub is accomplished by the agent polling the management hub. Furthermore, users are highly encouraged to protect edge nodes with a network firewall that prevents intrusion to the node's host. Despite these protections, if the agent's host operating system or the agent process itself is hacked or otherwise compromised, then only that edge node is compromised. All other parts of the Open Horizon system are unaffected.
 
