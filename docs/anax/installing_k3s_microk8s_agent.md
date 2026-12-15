@@ -32,6 +32,7 @@ This content describes how to install the {{site.data.keyword.ieam}} agent on [K
   - ARM64 (AArch64)
   - ppc64le
   - s390x
+  - riscv64
 
 * Operating system must be modern Linux variant with 64-bit and systemd support
 

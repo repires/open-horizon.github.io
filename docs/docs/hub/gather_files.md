@@ -44,6 +44,7 @@ FILES=(
   horizon-agent-linux-deb-arm64.tar.gz
   horizon-agent-linux-deb-armhf.tar.gz
   horizon-agent-linux-deb-ppc64el.tar.gz
+  horizon-agent-linux-deb-riscv64.tar.gz
   horizon-agent-linux-deb-s390x.tar.gz
   horizon-agent-linux-rpm-ppc64le.tar.gz
   horizon-agent-linux-rpm-s390x.tar.gz
@@ -67,6 +68,9 @@ for FILE in ${FILES[@]}; do
 	DIST=$( echo "${FILE}" | cut -d - -f 4 )
 	ARCH=$( echo "${FILE}" | cut -d - -f 5 | cut -d . -f 1 )
 
+	if [[ "${ARCH}" == "riscv64" ]]; then
+		ARCH="riscv64"
+	fi
 	if [[ "${ARCH}" == "ppc64le" ]]; then
 		ARCH="ppc64el"
 	fi
