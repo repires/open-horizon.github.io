@@ -43,6 +43,7 @@ To install and configure your edge device, click the link that represents your e
 - [Linux ppc64le devices or virtual machines](#ppc64le-machines)
 - [Linux on ARM (32-bit)](#arm-32-bit); for example, Raspberry Pi running Raspberry Pi OS
 - [Linux on ARM (64-bit)](#arm-64-bit); for example, NVIDIA Jetson Nano, TX1, or TX2
+- [Linux on ARM (64-bit) - Fedora / Red Hat Enterprise Linux](#arm-64-bit-fedora-rhel); for example, Raspberry Pi running Fedora aarch64, or ARM64 Industrial PCs
 - [macOS](#mac-os-x)
 
 ## Linux x86_64 devices or virtual machines {: #x86-machines }
@@ -65,7 +66,7 @@ Now that your edge device is prepared, continue on to [Installing the agent](reg
 
 ### Hardware requirements
 
-- 64-bit Intel&reg; device, AMD device, ppc64le device, or virtual machine
+- 64-bit Intel&reg; device, AMD device, ppc64le device, aarch64 ARM device, or virtual machine
 - An internet connection for your device (wired or WiFi)
 - (optional) Sensor hardware: Many Horizon edge services require specialized sensor hardware
 
@@ -232,6 +233,39 @@ Now that your edge device is prepared, continue on to [Installing the agent](reg
       ```
 
    3. Install the most recent version of Docker on your device. For more information, see [Install Docker&reg; ](https://docs.docker.com/engine/install/debian/).
+
+Now that your edge device is prepared, continue on to [Installing the agent](registration.md).
+
+## Linux on ARM (64-bit) - Fedora / Red Hat Enterprise Linux {: #arm-64-bit-fedora-rhel }
+
+### Hardware requirements
+
+- ARM64 (aarch64) device such as Raspberry Pi 4 or 5, or ARM64 Industrial PC
+- Storage: at least 10 GB (SD card or SSD)
+- An internet connection for your device (wired or WiFi)
+- (optional) Sensor hardware: Many Horizon edge services require specialized sensor hardware
+
+### Procedure
+
+1. Prepare your device by installing Fedora Linux or Red Hat Enterprise Linux&reg; for ARM64.
+
+   For Raspberry Pi, see the [Fedora ARM Raspberry Pi page](https://fedoraproject.org/wiki/Architectures/ARM/Raspberry_Pi) for images and installation instructions.
+
+2. Install the required container engine packages.
+
+   If you are running Fedora Linux 36 - 43:
+
+   ```bash
+   dnf install podman netavark
+   ```
+
+   If you are running Red Hat Enterprise Linux&reg; 9.x or 10.x:
+
+   ```bash
+   dnf install podman netavark
+   ```
+
+3. Verify the network stack is using Netavark instead of CNI. The Horizon agent requires Netavark so that the agent can set up networking scenarios such as dependent services between containers.
 
 Now that your edge device is prepared, continue on to [Installing the agent](registration.md).
 
