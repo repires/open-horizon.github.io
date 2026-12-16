@@ -39,6 +39,20 @@ The agent is responsible for downloading and starting containerized workloads. T
 
 When a model is deployed to an edge node, the agent downloads the model and verfies the model's signature to ensure that it has not been tampered with in transit. The signature and verification key are created when the model is published to the management hub. The agent stores the model in root protected storage on the host. A credential is provided to each service when it is started by the agent. The service uses that credential to identify itself and enable access to the models that the service is allowed to access. Every model object in Open Horizon indicates the list of services, which can access the model. Each service gets a new credential each time it is restarted by Open Horizon. The model object is not encrypted by Open Horizon. Because the model object is treated as a bag of bits by Open Horizon, a service implementation is free to encrypt the model if necessary. For more about how to use the MMS, see [Model management details](../developing/model_management_details.md).
 
+### Node and Agbot Token Requirements
+
+The Exchange recently added some minimum requirements for all Node and Agbot tokens.
+
+- a digit must occur at least once
+- a minimum of 15 chars
+- at least one uppercase letter
+- at least one lowercase letter
+
+For Korean, Japanese, and Chinese the requirements are:
+
+- a digit must occur at least once
+- a minimum of 15 chars
+
 ### Agbots
 
 The Open Horizon management hub contains several instances of an Agbot, which are responsible for initiating the deployment of workloads to all the edge nodes registered with the management hub. Agbots periodically look at all the deployment policies and patterns that have been published to the exchange, ensuring that the services in those patterns and policies are deployed on all the correct edge nodes. When an Agbot initiates a deployment request, it sends the request over the secure control plane. The deployment request contains everything the agent needs to verify the workload and its configuration, should the agent decide to accept the request. See [Agents](./security_privacy.md#agents) for security details on what the agent does. The Agbot also directs the MMS where and when to deploy models. See [Agents](./security_privacy.md#agents) for security details on how models are managed.
