@@ -21,6 +21,12 @@ export EDGE_CLUSTER_REGISTRY_TOKEN=<remote-image-registry-password>
 export IMAGE_ON_EDGE_CLUSTER_REGISTRY=<remote-image-registry-host>/<repository-name>/amd64_anax_k8s
 ```
 
+Or for arm64 (aarch64) architecture:
+
+```bash
+export IMAGE_ON_EDGE_CLUSTER_REGISTRY=<remote-image-registry-host>/<repository-name>/arm64_anax_k8s
+```
+
 Or for s390x architecture:
 
 ```bash
