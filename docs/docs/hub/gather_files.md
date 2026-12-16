@@ -17,7 +17,7 @@ Note: If you have not already installed the horizon-cli package on this host, do
 ```bash
 #!/bin/bash
 
-RELEASE="v2.32.0-1739"     # Set to whatever release is desired
+RELEASE="v2.32.0-1827"     # Set to whatever release is desired
 
 PKG="oh-packages"
 
@@ -44,6 +44,7 @@ FILES=(
   horizon-agent-linux-deb-arm64.tar.gz
   horizon-agent-linux-deb-armhf.tar.gz
   horizon-agent-linux-deb-ppc64el.tar.gz
+  horizon-agent-linux-deb-riscv64.tar.gz
   horizon-agent-linux-deb-s390x.tar.gz
   horizon-agent-linux-rpm-ppc64le.tar.gz
   horizon-agent-linux-rpm-s390x.tar.gz
