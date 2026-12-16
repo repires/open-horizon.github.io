@@ -21,7 +21,7 @@ Open Horizon securely negotiates and places these workloads and assets as it is 
 * amd64 (`x86_64`)
 * arm32 and arm64, including Mac M1 and M2
 * ppc64le
-* risc-v
+* riscv64
 * s390x
 
 ## Commercial Adoption

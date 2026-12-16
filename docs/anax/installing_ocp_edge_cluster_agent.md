@@ -31,6 +31,7 @@ This content describes how to install the {{site.data.keyword.ieam}} agent on yo
   - AMD64 (x86_64)
   - ARM64 (AArch64)
   - ppc64le
+  - riscv64
   - s390x
 
 * Operating system must be modern Linux variant with 64-bit and systemd support

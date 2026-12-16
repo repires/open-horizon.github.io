@@ -133,7 +133,7 @@ See [Security at the Edge ](https://www.ibm.com/cloud/blog/security-at-the-edge)
 
 ## How do I manage AI at the Edge with models vs AI on the Cloud? {: #ai_cloud }
 
-Typically, AI at the edge enables you to perform on-the-spot machine inferencing with subsecond latency, which enables real-time response based on use case and hardware (for example, RaspberryPi, Intel&reg; x86, ppc64le, and Nvidia Jetson nano). Open Horizon model management system enables you to deploy updated AI models without any service downtime.
+Typically, AI at the edge enables you to perform on-the-spot machine inferencing with subsecond latency, which enables real-time response based on use case and hardware (for example, RaspberryPi, Intel&reg; x86, ppc64le, riscv64, and Nvidia Jetson nano). Open Horizon model management system enables you to deploy updated AI models without any service downtime.
 
 See [Models Deployed at the Edge ](https://www.ibm.com/cloud/blog/models-deployed-at-the-edge).
 

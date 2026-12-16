@@ -44,8 +44,10 @@ FILES=(
   horizon-agent-linux-deb-arm64.tar.gz
   horizon-agent-linux-deb-armhf.tar.gz
   horizon-agent-linux-deb-ppc64el.tar.gz
+  horizon-agent-linux-deb-riscv64.tar.gz
   horizon-agent-linux-deb-s390x.tar.gz
   horizon-agent-linux-rpm-ppc64le.tar.gz
+  horizon-agent-linux-rpm-riscv64.tar.gz
   horizon-agent-linux-rpm-s390x.tar.gz
   horizon-agent-linux-rpm-x86_64.tar.gz
   horizon-agent-macOS-pkg-arm64.tar.gz

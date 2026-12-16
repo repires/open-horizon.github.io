@@ -41,6 +41,7 @@ To install and configure your edge device, click the link that represents your e
 - [Linux x86_64 devices or virtual machines](#x86-machines)
 - [Red Hat Enterprise Linux&reg; 8.x / 9.x / 10.x devices or virtual machines](#rhel8)
 - [Linux ppc64le devices or virtual machines](#ppc64le-machines)
+- [Linux riscv64 devices or virtual machines](#riscv64-machines)
 - [Linux on ARM (32-bit)](#arm-32-bit); for example, Raspberry Pi running Raspberry Pi OS
 - [Linux on ARM (64-bit)](#arm-64-bit); for example, NVIDIA Jetson Nano, TX1, or TX2
 - [macOS](#mac-os-x)
@@ -65,7 +66,7 @@ Now that your edge device is prepared, continue on to [Installing the agent](reg
 
 ### Hardware requirements
 
-- 64-bit Intel&reg; device, AMD device, ppc64le device, or virtual machine
+- 64-bit Intel&reg; device, AMD device, ppc64le device, riscv64 device, or virtual machine
 - An internet connection for your device (wired or WiFi)
 - (optional) Sensor hardware: Many Horizon edge services require specialized sensor hardware
 
@@ -133,6 +134,22 @@ Now that your edge device is prepared, continue on to [Installing the agent](reg
 Prepare your device by installing Red Hat Enterprise Linux&reg;.
 
 Install the most recent version of Podman on your device.
+
+Now that your edge device is prepared, continue on to [Installing the agent](registration.md).
+
+## Linux riscv64 devices or virtual machines {: #riscv64-machines }
+
+### Hardware requirements
+
+- RISC-V 64-bit device or virtual machine (for example, StarFive Star64, VisionFive 2, or Sipeed Lichee Pi 4A)
+- An internet connection for your device (wired or WiFi)
+- (optional) Sensor hardware: Many Horizon edge services require specialized sensor hardware
+
+### Procedure
+
+Prepare your device by installing a supported operating system. For more information, see [System requirements](../hub/requirements.md).
+
+Install the most recent version of Podman on your device. Docker is not available on RISC-V architectures.
 
 Now that your edge device is prepared, continue on to [Installing the agent](registration.md).
 
